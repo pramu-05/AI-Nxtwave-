@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.env.*
+.git/
+.gitignore
+.pytest_cache/
+.DS_Store
+models/*.pkl
+models/*.h5
+data/vector_db/
+data/raw_documents/
+uploads/
